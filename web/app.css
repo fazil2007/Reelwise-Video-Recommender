@@ -1,0 +1,79 @@
+#find {
+  max-width: 320px;
+}
+article.panel {
+  padding: 9px;
+  overflow: hidden;
+}
+article > div {
+  padding: 6px 3px 0 9px;
+}
+.cover {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 185px;
+  aspect-ratio: 1.87;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    130deg,
+    var(--bg),
+    color-mix(in srgb, var(--bg) 78%, black)
+  );
+  text-align: left;
+  padding: 19px;
+}
+.cover b {
+  font-size: clamp(20px, 2.2vw, 27px);
+  width: 86%;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+  z-index: 1;
+}
+.cover > .icon {
+  position: absolute;
+  right: -13px;
+  top: 10%;
+  opacity: 0.16;
+  transform: rotate(-15deg);
+  width: 46%;
+  height: 82%;
+}
+.cover span {
+  color: #ebefae;
+}
+.cover small {
+  color: white;
+}
+.cover i {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 5px;
+  background: #e9ef97;
+}
+dialog {
+  width: min(96%, 780px);
+}
+video {
+  width: 100%;
+  background: #222;
+  border-radius: 14px;
+}
+details p {
+  margin-top: 12px;
+}
+
+.speed select {
+  width: 100px;
+  padding-block: 6px;
+}
+#shelf .grow {
+  min-width: 145px;
+}
+#feed article > .quiet {
+  margin-left: 4px;
+}

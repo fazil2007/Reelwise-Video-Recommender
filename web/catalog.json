@@ -1,0 +1,14 @@
+[
+["Binary search in three moves","Code","search arrays algorithms","Start with a sorted list|Compare the middle item|Keep only the possible half","2  5  8  12  19  27  30|Find 19. The middle is 12.|19 is larger. Search 19, 27, 30."],
+["One loop, two pointers","Code","algorithms arrays search","Find a pair that totals ten|Start at both ends|Move the smaller end up","Use the sorted array 1, 3, 6, 7.|1 plus 7 is only 8.|3 plus 7 is 10. Stop."],
+["The stack behind undo","Code","structures history editor","Record each edit|Undo the last action|Redo with a second stack","Push A, then B, then C.|Pop C to return to AB.|Move C back to restore ABC."],
+["How a mean can mislead","Data","statistics numbers average","A typical day|One unusual day|Compare the median","Three daily sales are 3, 4 and 5.|With 100 added, the mean is 28.|The two middle values give 4.5."],
+["Teaching a classifier","Data","learning labels prediction","Show labelled examples|Learn a pattern|Test on unseen data","Provide examples of spam and mail.|Estimate which words predict spam.|Hold out a separate test set."],
+["Choosing a chart","Data","visual design chart statistics","Compare categories|Track changes over time|Look for a relationship","Use bars with a shared baseline.|Use a line with ordered dates.|Plot two variables as points."],
+["The spacing scale","Design","layout visual interface","Start with four pixels|Group related elements|Leave room between groups","Pick a small unit and repeat it.|Try eight pixels inside a group.|Use twenty four between sections."],
+["Make buttons readable","Design","interface contrast visual","Name the action|Create hierarchy|Check keyboard access","Say Save draft instead of OK.|Use one clear primary action.|Tab through every control."],
+["Build a type scale","Design","layout typography visual","Start with body text|Add a section heading|Reserve a title size","Try 16 pixels with generous leading.|Use 24 pixels and a heavier weight.|Use 36 for the main heading."],
+["How a packet travels","Networks","internet routing network","Find the address|Choose the next hop|Deliver the packet","DNS maps a name to an IP address.|Each router uses its routing table.|The destination handles the data."],
+["Why a browser caches","Networks","internet web speed","The first request|A repeat visit|Check for changes","A server sends a file and cache rules.|A fresh cached copy saves a trip.|An ETag can revalidate a stale copy."],
+["A request and a response","Networks","web internet server","Send a request|Read the status|Render the body","The client asks for a resource.|200 means the request succeeded.|The browser displays the content."]
+]
